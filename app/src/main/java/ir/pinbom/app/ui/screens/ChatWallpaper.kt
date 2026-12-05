@@ -67,15 +67,21 @@ class ChatWallpaperState internal constructor(context: Context) {
     var version by mutableIntStateOf(prefs.getInt("version", 0))
         private set
 
+    /**
+     * Backing state for [dim]. Kept private and named `dimState` so the JVM
+     * setter it generates (`setDimState`) never clashes with the public
+     * [setDim] function below.
+     */
+    private var dimState by mutableFloatStateOf(prefs.getFloat("dim", 0.25f))
+
     /** 0f = picture as is, up to [MaxDim] = strongly covered. */
-    var dim by mutableFloatStateOf(prefs.getFloat("dim", 0.25f))
-        private set
+    val dim: Float get() = dimState
 
     val hasWallpaper: Boolean get() = version > 0 && file.isFile
 
     fun setDim(value: Float) {
-        dim = value.coerceIn(0f, MaxDim)
-        prefs.edit().putFloat("dim", dim).apply()
+        dimState = value.coerceIn(0f, MaxDim)
+        prefs.edit().putFloat("dim", dimState).apply()
     }
 
     fun clear() {
