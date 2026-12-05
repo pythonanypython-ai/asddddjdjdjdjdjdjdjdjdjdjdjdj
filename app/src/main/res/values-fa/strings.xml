@@ -1,0 +1,515 @@
+<resources>
+    <string name="app_name">پینبوم</string>
+
+    <!-- واحدهای شمارش فشرده (faCount) -->
+    <string name="unit_thousand">هزار</string>
+    <string name="unit_million">میلیون</string>
+    <string name="unit_billion">میلیارد</string>
+
+    <!-- زمان نسبی (faRelativeTime) -->
+    <string name="time_now">همین حالا</string>
+    <string name="time_minutes_ago">%1$s دقیقه پیش</string>
+    <string name="time_hours_ago">%1$s ساعت پیش</string>
+    <string name="time_yesterday">دیروز</string>
+    <string name="time_days_ago">%1$s روز پیش</string>
+    <string name="time_months_ago">%1$s ماه پیش</string>
+    <string name="time_years_ago">%1$s سال پیش</string>
+
+    <!-- میان‌برهای لانچر -->
+    <string name="action_shortcut_create">ساخت پین</string>
+    <string name="action_shortcut_search">جستجو</string>
+
+    <!-- کنش‌های عمومی -->
+    <string name="action_save">ذخیره</string>
+    <string name="action_like">پسندیدن</string>
+    <string name="action_unlike">لغو پسندیدن</string>
+    <string name="action_download">دانلود تصویر</string>
+    <string name="download_success">تصویر در پوشهٔ Pictures/PinBom ذخیره شد</string>
+    <string name="download_failed">دانلود تصویر انجام نشد</string>
+    <string name="settings_upload_avatar">بارگذاری عکس پروفایل</string>
+    <string name="settings_avatar_upload_failed">بارگذاری عکس پروفایل انجام نشد</string>
+    <string name="action_saved">ذخیره شده</string>
+    <string name="action_load_more">بارگذاری بیشتر</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_done">تمام</string>
+    <string name="action_change">تغییر</string>
+    <string name="action_follow">دنبال کردن</string>
+    <string name="action_following">دنبال می‌کنید</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_hide">پنهان کردن</string>
+
+    <!-- حالت‌ها -->
+    <string name="state_offline">اتصال اینترنت برقرار نیست</string>
+    <string name="state_error_title">مشکلی پیش آمد</string>
+    <string name="state_error_body">اتصال خود را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="cd_pin_image">تصویر پین: %1$s</string>
+    <string name="cd_avatar">تصویر پروفایل %1$s</string>
+    <string name="cd_pinbom_logo">پینبوم</string>
+    <string name="cd_saved_badge">ذخیره‌شده</string>
+    <string name="cd_more_options">گزینه‌های بیشتر</string>
+    <string name="cd_search_field">جستجو در پینبوم</string>
+    <string name="cd_clear_query">پاک کردن متن جستجو</string>
+    <string name="cd_filter_chip">فیلتر: %1$s</string>
+    <string name="cd_unread">خوانده‌نشده</string>
+    <string name="cd_board_cover">کاور بورد</string>
+    <string name="cd_profile_cover">تصویر کاور پروفایل</string>
+    <string name="cd_close">بستن</string>
+    <string name="count_pins">%1$s پین</string>
+    <string name="state_empty_title">هنوز چیزی اینجا نیست</string>
+    <string name="state_empty_body">هر وقت چیزی برای نمایش باشد، همین‌جا ظاهر می‌شود.</string>
+
+    <!-- ناوبری -->
+    <!-- خانه و جستجو -->
+    <string name="feed_for_you">برای تو</string>
+    <string name="feed_following">دنبال‌شده‌ها</string>
+    <string name="feed_trending">ترند</string>
+    <string name="search_placeholder">جستجو در پینبوم</string>
+    <string name="search_tab_pins">پین‌ها</string>
+    <string name="search_tab_boards">بوردها</string>
+    <string name="search_tab_users">کاربران</string>
+    <string name="search_idle_title">دنبال چه چیزی هستید؟</string>
+    <string name="search_idle_body">پین، بورد یا آدم‌ها را جستجو کنید.</string>
+    <string name="search_no_results_title">چیزی پیدا نشد</string>
+    <string name="search_no_results_body">عبارت دیگری را امتحان کنید.</string>
+    <string name="search_recent_title">جستجوهای اخیر</string>
+    <string name="cd_open_settings">تنظیمات</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_search">جستجو</string>
+    <string name="nav_create">ساخت</string>
+    <string name="nav_notifications">اعلان‌ها</string>
+    <string name="nav_profile">پروفایل</string>
+
+    <!-- صفحهٔ پین -->
+    <string name="pin_profile">پروفایل</string>
+    <string name="pin_comments">دیدگاه‌ها</string>
+    <string name="pin_no_comments">هنوز دیدگاهی ثبت نشده؛ اولین نفر باشید.</string>
+    <string name="pin_comment_hint">دیدگاه شما</string>
+    <string name="pin_send">ارسال دیدگاه</string>
+    <string name="pin_related">پین‌های مشابه</string>
+    <string name="pin_save_to_board">ذخیره در بورد</string>
+    <string name="pin_saved_to">ذخیره شد در «%1$s»</string>
+    <string name="pin_no_boards">هنوز بوردی ساخته نشده است.</string>
+    <string name="pin_new_board">ساخت بورد جدید</string>
+    <string name="pin_board_name">نام بورد</string>
+    <string name="cd_like">پسندیدن</string>
+    <string name="cd_copy_link">کپی لینک</string>
+
+    <!-- پروفایل -->
+    <string name="profile_tab_pins">پین‌ها</string>
+    <string name="profile_tab_boards">بوردها</string>
+    <string name="profile_tab_saved">ذخیره‌شده</string>
+    <string name="profile_stat_pins">پین</string>
+    <string name="profile_stat_followers">دنبال‌کننده</string>
+    <string name="profile_stat_following">دنبال‌شده</string>
+    <string name="profile_settings">تنظیمات</string>
+    <string name="profile_edit_profile">ویرایش نمایه</string>
+    <string name="profile_change_avatar">تغییر عکس پروفایل</string>
+    <string name="profile_change_cover">تغییر کاور پروفایل</string>
+    <string name="profile_media_saved">تصویر نمایه به‌روزرسانی شد</string>
+    <string name="profile_media_failed">به‌روزرسانی تصویر نمایه ناموفق بود</string>
+
+    <!-- بوردها -->
+    <string name="boards_title">بوردهای من</string>
+    <string name="board_private">خصوصی</string>
+    <string name="board_description_hint">توضیح (اختیاری)</string>
+    <string name="board_edit_title">ویرایش بورد</string>
+    <string name="board_delete_title">حذف بورد</string>
+    <string name="board_delete_body">این بورد حذف می‌شود؛ خود پین‌ها پاک نمی‌شوند.</string>
+    <string name="board_created">بورد ساخته شد</string>
+    <string name="board_updated">بورد ویرایش شد</string>
+    <string name="board_deleted">بورد حذف شد</string>
+    <string name="pin_save_hint">یک بورد انتخاب کنید</string>
+
+    <!-- ساخت پین -->
+    <string name="create_title">ساخت پین</string>
+    <string name="create_upload">آپلود</string>
+    <string name="create_pick_image">انتخاب تصویر</string>
+    <string name="create_remove_image">حذف تصویر</string>
+    <string name="create_field_title">عنوان</string>
+    <string name="create_field_description">توضیح</string>
+    <string name="create_field_tags">تگ‌ها (با کاما جدا کنید)</string>
+    <string name="create_choose_board">انتخاب بورد</string>
+    <string name="create_queued">آپلود در پس‌زمینه صف شد</string>
+
+    <!-- اعلان‌ها -->
+    <string name="notifications_title">اعلان‌ها</string>
+    <string name="notifications_empty_title">اعلان تازه‌ای نیست</string>
+    <string name="notifications_empty_body">ذخیره‌شدن پین‌ها، پسندیدن‌ها و دنبال‌کردن‌ها این‌جا می‌آیند.</string>
+
+    <!-- تنظیمات -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_profile_section">پروفایل</string>
+    <string name="settings_display_name">نام نمایشی</string>
+    <string name="settings_bio">بیو</string>
+    <string name="settings_save_profile">ذخیرهٔ پروفایل</string>
+    <string name="settings_appearance">نمایش</string>
+    <string name="settings_dark_mode">تم تاریک</string>
+    <string name="settings_special_effects">افکت‌ها و انیمیشن‌های ویژه</string>
+    <string name="settings_special_effects_desc">برای اجرای سبک‌تر، پارتیکل‌ها، شاین و انتقال مشترک پین‌ها را خاموش کنید (حالت سبک).</string>
+    <string name="settings_server">سرور</string>
+    <string name="settings_account">حساب</string>
+    <string name="settings_logout">خروج از حساب</string>
+    <string name="settings_delete_account">حذف حساب</string>
+    <string name="settings_delete_title">حذف حساب؟</string>
+    <string name="settings_delete_body">تمام محتوای حساب شما حذف می‌شود و این عمل قابل بازگشت نیست.</string>
+
+    <!-- ورود و ثبت‌نام -->
+    <string name="auth_welcome">خوش آمدید</string>
+    <string name="auth_subtitle">برای شروع پین کردن وارد شوید یا حساب بسازید.</string>
+    <string name="auth_username">نام کاربری</string>
+    <string name="auth_email">ایمیل</string>
+    <string name="auth_identifier">نام کاربری یا ایمیل</string>
+    <string name="auth_password">رمز عبور</string>
+    <string name="auth_login">ورود</string>
+    <string name="auth_register">ساخت حساب</string>
+    <string name="auth_no_account_line">حساب ندارید؟</string>
+    <string name="auth_have_account_line">قبلاً حساب دارید؟</string>
+    <string name="auth_error_login">ورود ناموفق بود. نام کاربری و رمز عبور را بررسی کنید.</string>
+    <string name="auth_error_register">ساخت حساب انجام نشد. نام کاربری یا ایمیل دیگری امتحان کنید.</string>
+    <string name="auth_show_password">نمایش رمز</string>
+    <string name="auth_hide_password">پنهان‌کردن رمز</string>
+
+    <!-- اتصال به سرور -->
+    <string name="server_title">اتصال به سرور</string>
+    <string name="server_body">آدرس سرور پینبوم را وارد کنید؛ مثلاً http://192.168.1.10:8080</string>
+    <string name="server_placeholder">http://192.168.1.10:8080</string>
+    <string name="server_connect">اتصال</string>
+    <string name="server_invalid">آدرس باید با http:// یا https:// شروع شود.</string>
+    <string name="server_unreachable">پاسخی از %1$s نیامد</string>
+    <string name="server_loopback_hint">روی گوشی، 127.0.0.1 یعنی خودِ گوشی؛ آدرس کامپیوتر را وارد کنید، مثلاً http://192.168.1.10:8080. روی شبیه‌ساز از http://10.0.2.2:8080 استفاده کنید.</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_saved">ذخیره شد</string>
+    <string name="settings_language_changed">زبان تغییر کرد</string>
+    <string name="language_short_fa">فا</string>
+    <string name="language_short_en">EN</string>
+
+    <!-- پیشرفت آپلود (کارت درون‌برنامه‌ای و اعلان پیش‌زمینه) -->
+    <string name="upload_channel_name">آپلودها</string>
+    <string name="upload_channel_description">میزان آپلود شدن پین را نشان می‌دهد.</string>
+    <string name="upload_notification_title">آپلود پین</string>
+    <string name="upload_notification_percent">%1$s · %2$s٪</string>
+    <string name="upload_notification_done">پین آپلود شد</string>
+    <string name="upload_stage_preparing">آماده‌سازی…</string>
+    <string name="upload_stage_uploading">در حال آپلود…</string>
+    <string name="upload_stage_finishing">در حال نهایی‌سازی…</string>
+    <string name="upload_stage_done">انجام شد</string>
+    <string name="upload_stage_failed">آپلود ناموفق بود</string>
+    <string name="upload_stage_cancelled">آپلود لغو شد</string>
+    <string name="upload_card_percent">%1$s٪</string>
+    <string name="upload_card_announce">%1$s · %2$s٪</string>
+    <string name="upload_size_mb">%1$s از %2$s مگابایت</string>
+    <string name="upload_size_kb">%1$s از %2$s کیلوبایت</string>
+    <string name="upload_card_cancel">لغو آپلود</string>
+    <string name="upload_card_retry">تلاش دوباره</string>
+    <string name="upload_card_dismiss">بستن</string>
+    <string name="upload_error_unreadable">این تصویر خوانده نشد؛ تصویر دیگری انتخاب کنید.</string>
+    <string name="upload_error_unauthorized">نشست شما پایان یافته است. دوباره وارد شوید.</string>
+    <string name="upload_error_no_server">سروری تنظیم نشده است؛ نخست آن را تنظیم کنید.</string>
+
+    <!-- نوار ناوبری (قرص شناور و پنج سبک نشانگر آن) -->
+    <string name="settings_nav_bar">نوار ناوبری</string>
+    <string name="nav_style_notch">فرورفتگی</string>
+    <string name="nav_style_glow">درخشش</string>
+    <string name="nav_style_tile">کاشی</string>
+    <string name="nav_style_label">برچسب</string>
+    <string name="nav_style_underline">زیرخط</string>
+    <string name="auth_username_hint">۳ تا ۳۰ نویسه؛ حروف، عدد، نقطه، خط تیره یا زیرخط.</string>
+    <string name="auth_password_hint">رمز عبور باید حداقل ۸ نویسه داشته باشد.</string>
+    <string name="settings_button_color">رنگ دکمه‌ها</string>
+    <string name="setup_title">پین‌بوم را برای خودت تنظیم کن</string>
+    <string name="setup_subtitle">چند انتخاب ساده؛ هر زمان خواستی از تنظیمات تغییرشان بده.</string>
+    <string name="setup_dark_mode">حالت تاریک</string>
+    <string name="setup_dark_mode_desc">ظاهر تیره و آرام برای شب‌ها</string>
+    <string name="setup_button_color">رنگ اصلی دکمه‌ها</string>
+    <string name="setup_language">زبان برنامه</string>
+    <string name="setup_finish">بزن بریم</string>
+    <string name="setup_footer">تنظیماتت روی همین دستگاه ذخیره می‌شوند.</string>
+    <string name="setup_step_one">مرحله ۱ از ۲ · تم</string>
+    <string name="setup_step_two">مرحله ۲ از ۲ · شخصی‌سازی</string>
+    <string name="setup_next">ادامه</string>
+    <string name="setup_back">قبلی</string>
+    <string name="search_clear">پاک کردن</string>
+    <string name="search_trending_tags">تگ‌های داغ</string>
+    <string name="search_suggested_people">افراد پیشنهادی</string>
+    <string name="notif_channel_name">فعالیت‌ها</string>
+    <string name="notif_channel_desc">لایک، نظر و دنبال‌کننده‌ی جدید</string>
+    <string name="notif_title_fallback">پین‌بام</string>
+    <string name="notif_like">پین تو را پسندید</string>
+    <string name="notif_save">پین تو را ذخیره کرد</string>
+    <string name="notif_comment">روی پین تو نظر گذاشت</string>
+    <string name="notif_follow">تو را دنبال کرد</string>
+    <string name="notif_generic">فعالیت تازه‌ای برایت داشت</string>
+    <string name="notif_section_new">تازه</string>
+    <string name="notif_section_earlier">قبلی‌ها</string>
+    <string name="action_report">گزارش پست</string>
+    <string name="action_edit_pin">ویرایش پست</string>
+    <string name="action_delete_pin">حذف پست</string>
+    <string name="report_title">گزارش این پست</string>
+    <string name="report_reason_prompt">دلیل گزارش را انتخاب کنید</string>
+    <string name="report_spam">هرزنامه</string>
+    <string name="report_nudity">محتوای برهنگی یا جنسی</string>
+    <string name="report_violence">خشونت</string>
+    <string name="report_copyright">نقض حق نشر</string>
+    <string name="report_other">سایر موارد</string>
+    <string name="report_note_hint">توضیحات بیشتر (اختیاری)</string>
+    <string name="report_success">گزارش ارسال شد</string>
+    <string name="report_failed">ارسال گزارش انجام نشد. دوباره تلاش کنید.</string>
+    <string name="report_select_reason">دلیل گزارش را انتخاب کنید.</string>
+    <string name="edit_pin_title">ویرایش پست</string>
+    <string name="edit_pin_title_hint">عنوان</string>
+    <string name="edit_pin_description_hint">توضیحات</string>
+    <string name="edit_pin_saved">پست ویرایش شد</string>
+    <string name="edit_pin_failed">ویرایش پست انجام نشد.</string>
+    <string name="delete_pin_title">این پست حذف شود؟</string>
+    <string name="delete_pin_body">این پست و تصویر بارگذاری‌شدهٔ آن حذف می‌شود.</string>
+    <string name="delete_pin_success">پست حذف شد</string>
+    <string name="delete_pin_failed">حذف پست انجام نشد.</string>
+    <string name="auth_account_blocked">حساب شما مسدود شده است.\nدلیل: %1$s</string>
+    <string name="auth_block_reason_unavailable">سرور دلیل مشخصی برای مسدودی ارسال نکرده است.</string>
+    <string name="auth_session_expired">نشست شما پایان یافته یا لغو شده است. لطفاً دوباره وارد شوید.</string>
+
+    <!-- PinBom features: share, interests, settings and sessions -->
+    <string name="share_error_not_image">فایل اشتراک‌گذاری‌شده تصویر نیست.</string>
+    <string name="share_error_unreadable">خواندن تصویر اشتراک‌گذاری‌شده ممکن نشد.</string>
+    <string name="share_error_too_large">حجم تصویر باید حداکثر ۱۰ مگابایت باشد.</string>
+    <string name="share_error_empty">تصویری دریافت نشد.</string>
+    <string name="share_multiple_only_first">فقط اولین تصویر اشتراک‌گذاری‌شده استفاده می‌شود.</string>
+    <string name="share_image_failed">آماده‌سازی تصویر برای ارسال انجام نشد.</string>
+    <string name="share_image_chooser">ارسال تصویر</string>
+    <string name="share_image_label">تصویر پین‌بام</string>
+    <string name="interests_onboarding_title">علاقه‌مندی‌هایت را انتخاب کن</string>
+    <string name="interests_edit_title">ویرایش علاقه‌مندی‌ها</string>
+    <string name="interests_description">برای شخصی‌سازی صفحهٔ خانه، ۳ تا ۱۰ موضوع انتخاب کن.</string>
+    <string name="interests_selected_count">%1$d مورد انتخاب شده</string>
+    <string name="interests_skip">فعلاً رد کن</string>
+    <string name="interests_minimum">حداقل ۳ علاقه‌مندی انتخاب کن.</string>
+    <string name="interests_maximum">حداکثر می‌توانی ۱۰ علاقه‌مندی انتخاب کنی.</string>
+    <string name="settings_data_storage">داده و حافظه</string>
+    <string name="settings_data_saver">صرفه‌جویی در داده</string>
+    <string name="settings_upload_wifi_only">آپلود فقط با وای‌فای</string>
+    <string name="settings_cache_size_kb">حجم کش محلی: %1$s کیلوبایت</string>
+    <string name="settings_clear_cache">پاک کردن کش</string>
+    <string name="settings_clear_cache_confirm">تصاویر کش‌شده و داده‌های محلی پین پاک می‌شوند؛ حساب و نشست ورود شما باقی می‌ماند.</string>
+    <string name="settings_cache_cleared">کش پاک شد.</string>
+    <string name="settings_notification_types">انواع اعلان فعالیت</string>
+    <string name="settings_notify_likes">لایک‌ها</string>
+    <string name="settings_notify_comments">نظرها</string>
+    <string name="settings_notify_follows">دنبال‌کنندگان جدید</string>
+    <string name="settings_system_notifications">اعلان‌های سیستمی غیرفعال‌اند</string>
+    <string name="settings_open">باز کردن</string>
+    <string name="settings_active_sessions">دستگاه‌های فعال</string>
+    <string name="settings_unknown_device">دستگاه ناشناس</string>
+    <string name="settings_this_device">این دستگاه</string>
+    <string name="settings_last_active">آخرین فعالیت: %1$s</string>
+    <string name="settings_revoke_other_sessions">خروج از بقیهٔ دستگاه‌ها</string>
+    <string name="settings_revoke_other_sessions_confirm">از حساب در دستگاه‌های دیگر خارج می‌شوید؛ این دستگاه وارد حساب باقی می‌ماند.</string>
+    <string name="settings_revoke">خروج از حساب</string>
+    <string name="settings_logout_this_device">خروج از این دستگاه</string>
+    <string name="settings_no_sessions">دستگاه فعالی پیدا نشد.</string>
+    <string name="upload_waiting_wifi">در انتظار وای‌فای</string>
+    <string name="action_send_image">ارسال تصویر</string>
+    <string name="action_continue">ادامه</string>
+    <string name="share_watermark_brand">PinBom</string>
+
+    <!-- قابلیت‌های بک‌اند که به کلاینت اضافه شد: لیست افراد، مسدودسازی، گزارش، ابزار کامنت و برد، تنظیمات پوش -->
+    <string name="extras_more">بیشتر</string>
+    <string name="people_empty_followers">هنوز دنبال‌کننده‌ای نیست</string>
+    <string name="people_empty_following">هنوز کسی را دنبال نمی‌کند</string>
+
+    <string name="blocked_title">حساب‌های مسدودشده</string>
+    <string name="blocked_empty">حساب مسدودشده‌ای ندارید</string>
+    <string name="blocked_empty_hint">کسانی که مسدود می‌کنید نمی‌توانند شما را دنبال کنند یا فعالیتتان را ببینند.</string>
+    <string name="blocked_unblock">رفع مسدودی</string>
+
+    <string name="profile_block">مسدود کردن</string>
+    <string name="profile_unblock">رفع مسدودی</string>
+    <string name="profile_report">گزارش حساب</string>
+    <string name="profile_block_confirm_title">این حساب مسدود شود؟</string>
+    <string name="profile_block_confirm_body">این فرد نمی‌تواند شما را دنبال کند یا با پین‌هایتان تعامل داشته باشد. هر وقت خواستید از تنظیمات رفع مسدودی می‌کنید.</string>
+
+    <string name="report_reason_spam">اسپم</string>
+    <string name="report_reason_nudity">محتوای نامناسب</string>
+    <string name="report_reason_violence">خشونت</string>
+    <string name="report_reason_copyright">حق نشر</string>
+    <string name="report_reason_other">سایر</string>
+    <string name="report_send">ارسال گزارش</string>
+
+    <string name="comment_edit">ویرایش نظر</string>
+    <string name="comment_delete">حذف نظر</string>
+    <string name="comment_report">گزارش نظر</string>
+    <string name="comment_delete_confirm">این نظر برای همه حذف می‌شود.</string>
+
+    <string name="board_pin_remove">حذف از برد</string>
+    <string name="board_pin_remove_confirm">پین در پینبوم می‌ماند و فقط از این برد خارج می‌شود.</string>
+    <string name="board_pin_move">انتقال به برد دیگر</string>
+    <string name="board_pin_move_title">انتقال به…</string>
+    <string name="board_pin_no_other_boards">هنوز برد دیگری ندارید.</string>
+
+    <string name="push_title">اعلان‌های پوش</string>
+    <string name="push_master">دریافت اعلان پوش</string>
+    <string name="push_master_hint">خاموش‌کردن همه‌چیز در سمت سرور</string>
+    <string name="push_mentions">منشن‌ها</string>
+    <string name="push_broadcasts">اطلاعیه‌ها</string>
+
+    <string name="toast_blocked">حساب مسدود شد</string>
+    <string name="toast_unblocked">مسدودی حساب برداشته شد</string>
+    <string name="toast_user_reported">گزارش ارسال شد. ممنون.</string>
+    <string name="toast_comment_edited">نظر ویرایش شد</string>
+    <string name="toast_comment_deleted">نظر حذف شد</string>
+    <string name="toast_comment_reported">گزارش ارسال شد. ممنون.</string>
+    <string name="toast_pin_removed">از برد حذف شد</string>
+    <string name="toast_pin_moved">پین منتقل شد</string>
+    <string name="toast_prefs_saved">ذخیره شد</string>
+    <string name="toast_failed">مشکلی پیش آمد. دوباره تلاش کنید.</string>
+    <string name="board_invite_title">دعوت همکار به بورد</string>
+    <string name="board_invite_username">نام کاربری</string>
+    <string name="board_role_viewer">فقط مشاهده</string>
+    <string name="board_role_editor">ویرایشگر</string>
+    <string name="board_role_owner">مالک</string>
+    <string name="board_invite_action">دعوت</string>
+    <string name="board_invite_sent">دعوت‌نامه ارسال شد</string>
+    <string name="board_members_title">اعضای بورد</string>
+    <string name="board_invites_received">دعوت‌نامه‌های بورد</string>
+    <string name="board_invite_from">دعوت‌شده توسط %1$s · %2$s</string>
+    <string name="board_invite_accept">پذیرفتن</string>
+    <string name="board_invite_decline">رد کردن</string>
+    <string name="pin_content_controls">مدیریت محتوا</string>
+    <string name="pin_not_interested">علاقه‌ای ندارم</string>
+    <string name="pin_less_topic">از این موضوع کمتر نشان بده</string>
+    <string name="pin_mute_author">بی‌صدا کردن این کاربر</string>
+    <string name="pin_user_muted">کاربر بی‌صدا شد</string>
+    <string name="pin_feedback_saved">ترجیحات شما ذخیره شد</string>
+    <string name="pin_find_similar">پیدا کردن تصاویر مشابه</string>
+    <string name="search_by_image">جستجوی تصویری</string>
+    <string name="search_by_image_hint">یک تصویر انتخاب کن تا پین‌های شبیه به آن پیدا شوند.</string>
+    <string name="search_by_image_choose">انتخاب تصویر</string>
+    <string name="similar_select_area_hint">برای جستجوی بخشی از تصویر، روی آن بکش و محدوده را انتخاب کن.</string>
+    <string name="similar_search_selected_area">جستجوی تصاویر مشابه این بخش</string>
+    <string name="similar_search_whole_pin">جستجوی تصاویر مشابه کل پین</string>
+    <string name="chat_edit">ویرایش پیام</string>
+    <string name="chat_edit_message">ویرایش پیام شما</string>
+    <string name="chat_save">ذخیره</string>
+    <string name="chat_reply_preview">در پاسخ به یک پیام قبلی</string>
+    <string name="chat_messages">پیام‌ها</string>
+    <string name="chat_subtitle">گفت‌وگوهای خصوصی تو</string>
+    <string name="chat_search">جست‌وجوی نام کاربری یا افراد…</string>
+    <string name="chat_people">افراد</string>
+    <string name="chat_no_people">نتیجه‌ای پیدا نشد</string>
+    <string name="chat_conversations">گفت‌وگوها</string>
+    <string name="chat_send_message">پیام</string>
+    <string name="chat_no_conversations">هنوز گفت‌وگویی نداری</string>
+    <string name="chat_start_hint">از صفحهٔ پروفایل یک نفر پیام بده یا نامش را جست‌وجو کن.</string>
+    <string name="chat_open_conversation">گفت‌وگو</string>
+    <string name="chat_typing">در حال نوشتن…</string>
+    <string name="chat_private_message">پیام خصوصی</string>
+    <string name="chat_reply_to">پاسخ به: %1$s</string>
+    <string name="chat_reply_cancel">لغو پاسخ</string>
+    <string name="chat_recording">در حال ضبط پیام صوتی…</string>
+    <string name="chat_send_voice">ارسال ویس</string>
+    <string name="chat_composer_hint">پیامت رو بنویس…</string>
+    <string name="chat_voice">پیام صوتی</string>
+    <string name="chat_playing">در حال پخش</string>
+    <string name="chat_pin_forwarded">پین فوروارد شده</string>
+    <string name="chat_manage_message">مدیریت پیام</string>
+    <string name="chat_reply">پاسخ به این پیام</string>
+    <string name="chat_delete">حذف پیام</string>
+    <string name="chat_close">بستن</string>
+    <string name="chat_first_message">اولین پیام رو بفرست و گفت‌وگو رو شروع کن</string>
+    <string name="chat_now">اکنون</string>
+    <string name="chat_read">خوانده شده</string>
+    <string name="chat_sent">ارسال شده</string>
+    <string name="chat_forward_picker_subtitle">برای ارسال پین، یک گفت‌وگوی خصوصی انتخاب کن.</string>
+    <string name="chat_forward_pin">ارسال به دایرکت</string>
+    <string name="chat_forward_failed">ارسال پین انجام نشد. اتصال را بررسی کن و دوباره تلاش کن.</string>
+    <string name="chat_pin">پین</string>
+    <string name="chat_more">بیشتر</string>
+    <string name="chat_voice_playback">پخش پیام صوتی</string>
+    <string name="chat_record_permission">برای ضبط صدا باید اجازهٔ میکروفون بدهی</string>
+    <string name="chat_error_recording">ضبط پیام صوتی شروع نشد</string>
+    <string name="chat_search_conversations">گفت‌وگوها</string>
+    <string name="chat_send">ارسال</string>
+    <string name="chat_default_name">گفت‌وگو</string>
+    <string name="chat_start_conversation">شروع گفت‌وگو</string>
+    <string name="chat_empty_preview">شروع گفت‌وگو</string>
+    <string name="chat_failed_title">بارگذاری پیام‌ها ناموفق بود</string>
+    <string name="chat_error">مشکلی پیش آمد؛ دوباره تلاش کن.</string>
+
+    <string name="chat_search_messages">جست‌وجو در پیام‌ها</string>
+    <string name="chat_mark_read">علامت‌گذاری به‌عنوان خوانده‌شده</string>
+    <string name="chat_refresh">به‌روزرسانی گفت‌وگو</string>
+    <string name="chat_delete_confirm">این پیام برای همه حذف شود؟ این کار قابل بازگشت نیست.</string>
+    <string name="chat_copy">کپی متن</string>
+    <string name="chat_deleted_pin">این پین توسط مدیر حذف شده است.</string>
+    <string name="chat_no_search_matches">پیامی با این عبارت پیدا نشد.</string>
+    <string name="chat_edited">ویرایش‌شده</string>
+
+    <!-- Composer جمع‌وجور -->
+    <string name="chat_composer_span_hint">پیام</string>
+    <string name="chat_emoji_open">ایموجی</string>
+    <string name="chat_emoji_close">بستن ایموجی</string>
+    <string name="chat_emoji_cat_smileys">ایموجی صورت</string>
+    <string name="chat_emoji_cat_gestures">دست‌ها</string>
+    <string name="chat_emoji_cat_hearts">قلب‌ها</string>
+    <string name="chat_emoji_cat_objects">اشیا</string>
+    <string name="chat_record_start">برای ضبط نگه دار</string>
+    <string name="chat_record_stop">ضبط کن</string>
+    <string name="chat_recording_hold">رها کن تا ارسال شود</string>
+    <string name="chat_cancel_recording">لغو ضبط</string>
+    <string name="chat_new_messages">پیام‌های جدید</string>
+    <string name="chat_search_people">افراد</string>
+    <string name="chat_search_failed">جست‌وجو انجام نشد؛ دوباره تلاش کن.</string>
+    <string name="chat_day_today">امروز</string>
+    <string name="chat_copied">کپی شد</string>
+    <string name="chat_attach_pin">ارسال پین</string>
+    <string name="chat_attach_pin_hint">روی یک پین بزن تا به این گفت‌وگو برود.</string>
+    <string name="chat_attach_pin_empty">هنوز پینی برای فرستادن نیست.</string>
+
+    <string name="chat_emoji_cat_activities">فعالیت‌ها</string>
+    <string name="chat_emoji_cat_animals">حیوانات و طبیعت</string>
+    <string name="chat_emoji_cat_flags">پرچم‌ها</string>
+    <string name="chat_emoji_cat_food">غذا و نوشیدنی</string>
+    <string name="chat_emoji_cat_recent">اخیر</string>
+    <string name="chat_emoji_cat_symbols">نمادها</string>
+    <string name="chat_emoji_cat_travel">سفر و مکان‌ها</string>
+    <string name="chat_emoji_backspace">پاک کردن</string>
+    <string name="chat_sending">در حال ارسال</string>
+    <string name="chat_retry">ارسال نشد. برای تلاش دوباره بزن</string>
+    <string name="chat_slide_cancel">برای لغو بکش</string>
+
+    <!-- انتخاب‌گر تصویر داخل برنامه -->
+    <string name="picker_title">انتخاب عکس</string>
+    <string name="picker_all_photos">همه‌ی عکس‌ها</string>
+    <string name="picker_other_album">سایر</string>
+    <string name="picker_close">بستن</string>
+    <string name="picker_files">مرور فایل‌ها</string>
+    <string name="picker_partial_hint">فقط به بخشی از عکس‌ها دسترسی داده‌اید.</string>
+    <string name="picker_manage">مدیریت</string>
+    <string name="picker_permission_title">دسترسی به عکس‌ها</string>
+    <string name="picker_permission_body">برای اینکه گالری‌ات همین‌جا نمایش داده شود و سریع عکس انتخاب کنی، پین‌بوم به اجازه‌ی دسترسی نیاز دارد. عکس‌ها تا وقتی انتخابشان نکنی روی گوشی می‌مانند.</string>
+    <string name="picker_allow">اجازه‌ی دسترسی</string>
+    <string name="picker_open_settings">باز کردن تنظیمات</string>
+    <string name="picker_use_files">به‌جایش از فایل‌ها انتخاب کن</string>
+    <string name="picker_empty">عکسی روی این دستگاه پیدا نشد.</string>
+
+    <!-- ورود / ساخت حساب -->
+    <string name="auth_headline_login">خوش برگشتید</string>
+    <string name="auth_headline_register">حساب خود را بسازید</string>
+    <string name="auth_subtitle_login">برای دیدن پین‌ها و بردهایتان وارد شوید.</string>
+    <string name="auth_subtitle_register">فقط چند ثانیه طول می‌کشد. پین کردن چیزهای دلخواهتان را شروع کنید.</string>
+    <string name="auth_strength_weak">ضعیف</string>
+    <string name="auth_strength_ok">متوسط</string>
+    <string name="auth_strength_strong">قوی</string>
+
+    <!-- پس‌زمینه‌ی چت و میان‌بر پروفایل -->
+    <string name="chat_wallpaper_title">پس‌زمینه‌ی چت</string>
+    <string name="chat_wallpaper_choose">انتخاب از گالری</string>
+    <string name="chat_wallpaper_remove">حذف پس‌زمینه</string>
+    <string name="chat_wallpaper_dim">تیرگی</string>
+    <string name="chat_wallpaper_empty">پس‌زمینه‌ای انتخاب نشده</string>
+    <string name="chat_wallpaper_saved">پس‌زمینه تغییر کرد</string>
+    <string name="chat_wallpaper_failed">این عکس قابل استفاده نبود</string>
+    <string name="chat_open_profile">مشاهده‌ی پروفایل</string>
+</resources>

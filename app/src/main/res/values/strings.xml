@@ -1,0 +1,515 @@
+<resources>
+    <string name="app_name">PinBom</string>
+
+    <!-- Compact count units (helper: faCount) -->
+    <string name="unit_thousand">K</string>
+    <string name="unit_million">M</string>
+    <string name="unit_billion">B</string>
+
+    <!-- Relative time (helper: faRelativeTime) -->
+    <string name="time_now">just now</string>
+    <string name="time_minutes_ago">%1$s min ago</string>
+    <string name="time_hours_ago">%1$s h ago</string>
+    <string name="time_yesterday">yesterday</string>
+    <string name="time_days_ago">%1$s d ago</string>
+    <string name="time_months_ago">%1$s mo ago</string>
+    <string name="time_years_ago">%1$s y ago</string>
+
+    <!-- Launcher shortcuts -->
+    <string name="action_shortcut_create">Create pin</string>
+    <string name="action_shortcut_search">Search</string>
+
+    <!-- Generic actions -->
+    <string name="action_save">Save</string>
+    <string name="action_like">Like</string>
+    <string name="action_unlike">Unlike</string>
+    <string name="action_download">Download image</string>
+    <string name="download_success">Saved to Pictures/PinBom</string>
+    <string name="download_failed">Could not download the image</string>
+    <string name="settings_upload_avatar">Upload profile photo</string>
+    <string name="settings_avatar_upload_failed">Could not upload profile photo</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_load_more">Load more</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_change">Change</string>
+    <string name="action_follow">Follow</string>
+    <string name="action_following">Following</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_back">Back</string>
+    <string name="action_hide">Hide</string>
+    <string name="action_report">Report</string>
+    <string name="action_edit_pin">Edit pin</string>
+    <string name="action_delete_pin">Delete pin</string>
+    <string name="report_title">Report this pin</string>
+    <string name="report_reason_prompt">Choose a reason</string>
+    <string name="report_spam">Spam</string>
+    <string name="report_nudity">Nudity or sexual content</string>
+    <string name="report_violence">Violence</string>
+    <string name="report_copyright">Copyright</string>
+    <string name="report_other">Other</string>
+    <string name="report_note_hint">Additional details (optional)</string>
+    <string name="report_success">Report submitted</string>
+    <string name="report_failed">Could not submit report. Please try again.</string>
+    <string name="report_select_reason">Select a report reason.</string>
+    <string name="edit_pin_title">Edit pin</string>
+    <string name="edit_pin_title_hint">Title</string>
+    <string name="edit_pin_description_hint">Description</string>
+    <string name="edit_pin_saved">Pin updated</string>
+    <string name="edit_pin_failed">Could not update pin.</string>
+    <string name="delete_pin_title">Delete this pin?</string>
+    <string name="delete_pin_body">This pin and its hosted image will be removed.</string>
+    <string name="delete_pin_success">Pin deleted</string>
+    <string name="delete_pin_failed">Could not delete pin.</string>
+
+    <!-- States -->
+    <string name="state_offline">No internet connection</string>
+    <string name="state_error_title">Something went wrong</string>
+    <string name="state_error_body">Check your connection and try again.</string>
+    <string name="cd_pin_image">Pin image: %1$s</string>
+    <string name="cd_avatar">Avatar of %1$s</string>
+    <string name="cd_pinbom_logo">PinBom</string>
+    <string name="cd_saved_badge">Saved</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_search_field">Search PinBom</string>
+    <string name="cd_clear_query">Clear search</string>
+    <string name="cd_filter_chip">Filter: %1$s</string>
+    <string name="cd_unread">Unread</string>
+    <string name="cd_board_cover">Board cover</string>
+    <string name="cd_profile_cover">Profile cover</string>
+    <string name="cd_close">Close</string>
+    <string name="count_pins">%1$s pins</string>
+    <string name="state_empty_title">Nothing here yet</string>
+    <string name="state_empty_body">When there is something to show, it will appear right here.</string>
+
+    <!-- Navigation -->
+    <!-- Home & search -->
+    <string name="feed_for_you">For you</string>
+    <string name="feed_following">Following</string>
+    <string name="feed_trending">Trending</string>
+    <string name="search_placeholder">Search PinBom</string>
+    <string name="search_tab_pins">Pins</string>
+    <string name="search_tab_boards">Boards</string>
+    <string name="search_tab_users">People</string>
+    <string name="search_idle_title">What are you looking for?</string>
+    <string name="search_idle_body">Search for pins, boards or people.</string>
+    <string name="search_no_results_title">Nothing found</string>
+    <string name="search_no_results_body">Try a different phrase.</string>
+    <string name="search_recent_title">Recent searches</string>
+    <string name="cd_open_settings">Settings</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Pin detail -->
+    <string name="pin_profile">Profile</string>
+    <string name="pin_comments">Comments</string>
+    <string name="pin_no_comments">No comments yet — be the first.</string>
+    <string name="pin_comment_hint">Add a comment</string>
+    <string name="pin_send">Post comment</string>
+    <string name="pin_related">More like this</string>
+    <string name="pin_save_to_board">Save to board</string>
+    <string name="pin_saved_to">Saved to “%1$s”</string>
+    <string name="pin_no_boards">No boards yet.</string>
+    <string name="pin_new_board">Create board</string>
+    <string name="pin_board_name">Board name</string>
+    <string name="cd_like">Like</string>
+    <string name="cd_copy_link">Copy link</string>
+
+    <!-- Profile -->
+    <string name="profile_tab_pins">Pins</string>
+    <string name="profile_tab_boards">Boards</string>
+    <string name="profile_tab_saved">Saved</string>
+    <string name="profile_stat_pins">Pins</string>
+    <string name="profile_stat_followers">Followers</string>
+    <string name="profile_stat_following">Following</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_edit_profile">Edit profile</string>
+    <string name="profile_change_avatar">Change profile photo</string>
+    <string name="profile_change_cover">Change profile cover</string>
+    <string name="profile_media_saved">Profile image updated</string>
+    <string name="profile_media_failed">Could not update the profile image</string>
+
+    <!-- Boards -->
+    <string name="boards_title">My boards</string>
+    <string name="board_private">Private</string>
+    <string name="board_description_hint">Description (optional)</string>
+    <string name="board_edit_title">Edit board</string>
+    <string name="board_delete_title">Delete board</string>
+    <string name="board_delete_body">The board is removed. The pins themselves stay.</string>
+    <string name="board_created">Board created</string>
+    <string name="board_updated">Board updated</string>
+    <string name="board_deleted">Board deleted</string>
+    <string name="pin_save_hint">Choose a board</string>
+
+    <!-- Create pin -->
+    <string name="create_title">Create pin</string>
+    <string name="create_upload">Upload</string>
+    <string name="create_pick_image">Choose image</string>
+    <string name="create_remove_image">Remove image</string>
+    <string name="create_field_title">Title</string>
+    <string name="create_field_description">Description</string>
+    <string name="create_field_tags">Tags (comma separated)</string>
+    <string name="create_choose_board">Choose board</string>
+    <string name="create_queued">Upload queued in the background</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty_title">Nothing new yet</string>
+    <string name="notifications_empty_body">Saves, likes and follows land right here.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_profile_section">Profile</string>
+    <string name="settings_display_name">Display name</string>
+    <string name="settings_bio">Bio</string>
+    <string name="settings_save_profile">Save profile</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_dark_mode">Dark theme</string>
+    <string name="settings_special_effects">Special effects and animations</string>
+    <string name="settings_special_effects_desc">Turn off particles, shimmer, and shared pin transitions for a lighter experience (Lite mode).</string>
+    <string name="settings_server">Server</string>
+    <string name="settings_account">Account</string>
+    <string name="settings_logout">Log out</string>
+    <string name="settings_delete_account">Delete account</string>
+    <string name="settings_delete_title">Delete account?</string>
+    <string name="settings_delete_body">All of your content is removed. This cannot be undone.</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome">Welcome</string>
+    <string name="auth_subtitle">Sign in or create an account to start pinning.</string>
+    <string name="auth_username">Username</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_identifier">Username or email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_login">Log in</string>
+    <string name="auth_register">Create account</string>
+    <string name="auth_no_account_line">Don\'t have an account?</string>
+    <string name="auth_have_account_line">Already have an account?</string>
+    <string name="auth_error_login">Login failed. Check your username and password.</string>
+    <string name="auth_error_register">Couldn\'t create the account. Try another username or email.</string>
+    <string name="auth_show_password">Show password</string>
+    <string name="auth_hide_password">Hide password</string>
+
+    <!-- Server setup -->
+    <string name="server_title">Connect to server</string>
+    <string name="server_body">Enter your PinBom server address, for example http://192.168.1.10:8080</string>
+    <string name="server_placeholder">http://192.168.1.10:8080</string>
+    <string name="server_connect">Connect</string>
+    <string name="server_invalid">The address must start with http:// or https://</string>
+    <string name="server_unreachable">No answer from %1$s</string>
+    <string name="server_loopback_hint">On a phone, 127.0.0.1 means the phone itself — enter your computer\'s address, for example http://192.168.1.10:8080. On an emulator, use http://10.0.2.2:8080.</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_saved">Saved</string>
+    <string name="settings_language_changed">Language changed</string>
+    <string name="language_short_fa">فا</string>
+    <string name="language_short_en">EN</string>
+
+    <!-- Upload progress (in-app card + foreground notification) -->
+    <string name="upload_channel_name">Uploads</string>
+    <string name="upload_channel_description">Shows how much of a pin has been uploaded.</string>
+    <string name="upload_notification_title">Uploading pin</string>
+    <string name="upload_notification_percent">%1$s · %2$s%%</string>
+    <string name="upload_notification_done">Pin uploaded</string>
+    <string name="upload_stage_preparing">Preparing…</string>
+    <string name="upload_stage_uploading">Uploading…</string>
+    <string name="upload_stage_finishing">Finishing…</string>
+    <string name="upload_stage_done">Done</string>
+    <string name="upload_stage_failed">Upload failed</string>
+    <string name="upload_stage_cancelled">Upload cancelled</string>
+    <string name="upload_card_percent">%1$s%%</string>
+    <string name="upload_card_announce">%1$s · %2$s%%</string>
+    <string name="upload_size_mb">%1$s / %2$s MB</string>
+    <string name="upload_size_kb">%1$s / %2$s KB</string>
+    <string name="upload_card_cancel">Cancel upload</string>
+    <string name="upload_card_retry">Retry</string>
+    <string name="upload_card_dismiss">Dismiss</string>
+    <string name="upload_error_unreadable">This image could not be read. Pick another one.</string>
+    <string name="upload_error_unauthorized">Your session has ended. Sign in again.</string>
+    <string name="upload_error_no_server">No server is configured. Set one up first.</string>
+
+    <!-- Navigation bar (the floating pill, its five indicator styles) -->
+    <string name="settings_nav_bar">Navigation bar</string>
+    <string name="nav_style_notch">Notch</string>
+    <string name="nav_style_glow">Glow</string>
+    <string name="nav_style_tile">Tile</string>
+    <string name="nav_style_label">Label</string>
+    <string name="nav_style_underline">Underline</string>
+    <string name="auth_username_hint">3–30 characters: letters, numbers, dots, dashes or underscores.</string>
+    <string name="auth_password_hint">Password must contain at least 8 characters.</string>
+    <string name="settings_button_color">Button color</string>
+    <string name="setup_title">Make PinBom yours</string>
+    <string name="setup_subtitle">A few quick choices. You can change them any time in Settings.</string>
+    <string name="setup_dark_mode">Dark mode</string>
+    <string name="setup_dark_mode_desc">A calm, darker look for evenings</string>
+    <string name="setup_button_color">Primary button color</string>
+    <string name="setup_language">App language</string>
+    <string name="setup_finish">Let’s go</string>
+    <string name="setup_footer">Your preferences are saved on this device.</string>
+    <string name="setup_step_one">STEP 1 OF 2 · THEME</string>
+    <string name="setup_step_two">STEP 2 OF 2 · PERSONALIZE</string>
+    <string name="setup_next">Continue</string>
+    <string name="setup_back">Back</string>
+    <string name="search_clear">Clear</string>
+    <string name="search_trending_tags">Trending tags</string>
+    <string name="search_suggested_people">People to follow</string>
+    <string name="notif_channel_name">Activity</string>
+    <string name="notif_channel_desc">Likes, comments and new followers</string>
+    <string name="notif_title_fallback">PinBom</string>
+    <string name="notif_like">liked your pin</string>
+    <string name="notif_save">saved your pin</string>
+    <string name="notif_comment">commented on your pin</string>
+    <string name="notif_follow">started following you</string>
+    <string name="notif_generic">has new activity for you</string>
+    <string name="notif_section_new">New</string>
+    <string name="notif_section_earlier">Earlier</string>
+    <string name="auth_account_blocked">Your account has been blocked.\nReason: %1$s</string>
+    <string name="auth_block_reason_unavailable">The server did not provide a specific reason.</string>
+    <string name="auth_session_expired">Your session ended or was revoked. Please sign in again.</string>
+
+    <!-- PinBom features: share, interests, settings and sessions -->
+    <string name="share_error_not_image">The shared file is not an image.</string>
+    <string name="share_error_unreadable">The shared image could not be read.</string>
+    <string name="share_error_too_large">Images must be 10 MB or smaller.</string>
+    <string name="share_error_empty">No image was received.</string>
+    <string name="share_multiple_only_first">Only the first shared image will be used.</string>
+    <string name="share_image_failed">Could not prepare the image for sharing.</string>
+    <string name="share_image_chooser">Share image</string>
+    <string name="share_image_label">PinBom image</string>
+    <string name="interests_onboarding_title">Choose your interests</string>
+    <string name="interests_edit_title">Edit interests</string>
+    <string name="interests_description">Choose 3 to 10 topics to personalize your home feed.</string>
+    <string name="interests_selected_count">%1$d selected</string>
+    <string name="interests_skip">Skip for now</string>
+    <string name="interests_minimum">Choose at least 3 interests.</string>
+    <string name="interests_maximum">You can choose up to 10 interests.</string>
+    <string name="settings_data_storage">Data and storage</string>
+    <string name="settings_data_saver">Save data</string>
+    <string name="settings_upload_wifi_only">Upload only on Wi-Fi</string>
+    <string name="settings_cache_size_kb">Local cache: %1$s KB</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_clear_cache_confirm">This removes cached images and local pin data. Your account and sign-in session will remain.</string>
+    <string name="settings_cache_cleared">Cache cleared.</string>
+    <string name="settings_notification_types">Activity notification types</string>
+    <string name="settings_notify_likes">Likes</string>
+    <string name="settings_notify_comments">Comments</string>
+    <string name="settings_notify_follows">New followers</string>
+    <string name="settings_system_notifications">System notifications are disabled</string>
+    <string name="settings_open">Open</string>
+    <string name="settings_active_sessions">Active devices</string>
+    <string name="settings_unknown_device">Unknown device</string>
+    <string name="settings_this_device">This device</string>
+    <string name="settings_last_active">Last active: %1$s</string>
+    <string name="settings_revoke_other_sessions">Sign out other devices</string>
+    <string name="settings_revoke_other_sessions_confirm">Other devices will be signed out. This device will stay signed in.</string>
+    <string name="settings_revoke">Sign out</string>
+    <string name="settings_logout_this_device">Sign out this device</string>
+    <string name="settings_no_sessions">No active devices found.</string>
+    <string name="upload_waiting_wifi">Waiting for Wi-Fi</string>
+    <string name="action_send_image">Send image</string>
+    <string name="action_continue">Continue</string>
+    <string name="share_watermark_brand">PinBom</string>
+
+    <!-- Backend features added to the client: people lists, blocking, reports, comment and board tools, push prefs -->
+    <string name="extras_more">More</string>
+    <string name="people_empty_followers">No followers yet</string>
+    <string name="people_empty_following">Not following anyone yet</string>
+
+    <string name="blocked_title">Blocked accounts</string>
+    <string name="blocked_empty">No blocked accounts</string>
+    <string name="blocked_empty_hint">People you block can\'t follow you or see your activity.</string>
+    <string name="blocked_unblock">Unblock</string>
+
+    <string name="profile_block">Block</string>
+    <string name="profile_unblock">Unblock</string>
+    <string name="profile_report">Report account</string>
+    <string name="profile_block_confirm_title">Block this account?</string>
+    <string name="profile_block_confirm_body">They won\'t be able to follow you or interact with your pins. You can unblock them any time in Settings.</string>
+
+    <string name="report_reason_spam">Spam</string>
+    <string name="report_reason_nudity">Nudity</string>
+    <string name="report_reason_violence">Violence</string>
+    <string name="report_reason_copyright">Copyright</string>
+    <string name="report_reason_other">Other</string>
+    <string name="report_send">Send report</string>
+
+    <string name="comment_edit">Edit comment</string>
+    <string name="comment_delete">Delete comment</string>
+    <string name="comment_report">Report comment</string>
+    <string name="comment_delete_confirm">This comment will be removed for everyone.</string>
+
+    <string name="board_pin_remove">Remove from board</string>
+    <string name="board_pin_remove_confirm">The pin stays on PinBom; it only leaves this board.</string>
+    <string name="board_pin_move">Move to another board</string>
+    <string name="board_pin_move_title">Move to…</string>
+    <string name="board_pin_no_other_boards">You have no other boards yet.</string>
+
+    <string name="push_title">Push notifications</string>
+    <string name="push_master">Allow push notifications</string>
+    <string name="push_master_hint">Turn everything off at the server</string>
+    <string name="push_mentions">Mentions</string>
+    <string name="push_broadcasts">Announcements</string>
+
+    <string name="toast_blocked">Account blocked</string>
+    <string name="toast_unblocked">Account unblocked</string>
+    <string name="toast_user_reported">Report sent. Thank you.</string>
+    <string name="toast_comment_edited">Comment updated</string>
+    <string name="toast_comment_deleted">Comment deleted</string>
+    <string name="toast_comment_reported">Report sent. Thank you.</string>
+    <string name="toast_pin_removed">Removed from board</string>
+    <string name="toast_pin_moved">Pin moved</string>
+    <string name="toast_prefs_saved">Saved</string>
+    <string name="toast_failed">Something went wrong. Try again.</string>
+    <string name="board_invite_title">Invite collaborators</string>
+    <string name="board_invite_username">Username</string>
+    <string name="board_role_viewer">Viewer</string>
+    <string name="board_role_editor">Editor</string>
+    <string name="board_role_owner">Owner</string>
+    <string name="board_invite_action">Invite</string>
+    <string name="board_invite_sent">Invitation sent</string>
+    <string name="board_members_title">Board members</string>
+    <string name="board_invites_received">Board invitations</string>
+    <string name="board_invite_from">Invited by %1$s · %2$s</string>
+    <string name="board_invite_accept">Accept</string>
+    <string name="board_invite_decline">Decline</string>
+    <string name="pin_content_controls">Content controls</string>
+    <string name="pin_not_interested">Not interested</string>
+    <string name="pin_less_topic">Show less like this</string>
+    <string name="pin_mute_author">Mute this user</string>
+    <string name="pin_user_muted">User muted</string>
+    <string name="pin_feedback_saved">Your preferences were updated</string>
+    <string name="pin_find_similar">Find similar images</string>
+    <string name="search_by_image">Search by image</string>
+    <string name="search_by_image_hint">Choose an image to find visually similar pins.</string>
+    <string name="search_by_image_choose">Choose image</string>
+    <string name="similar_select_area_hint">Drag across the image to select the part you want to match.</string>
+    <string name="similar_search_selected_area">Find similar to this area</string>
+    <string name="similar_search_whole_pin">Find similar to the whole pin</string>
+    <string name="chat_edit">Edit message</string>
+    <string name="chat_edit_message">Edit your message</string>
+    <string name="chat_save">Save</string>
+    <string name="chat_reply_preview">Replied to an earlier message</string>
+    <string name="chat_messages">Messages</string>
+    <string name="chat_subtitle">Your private conversations</string>
+    <string name="chat_search">Search people or usernames…</string>
+    <string name="chat_people">People</string>
+    <string name="chat_no_people">No people found</string>
+    <string name="chat_conversations">Conversations</string>
+    <string name="chat_send_message">Message</string>
+    <string name="chat_no_conversations">No conversations yet</string>
+    <string name="chat_start_hint">Find someone from their profile or search their name to start chatting.</string>
+    <string name="chat_open_conversation">Conversation</string>
+    <string name="chat_typing">Typing…</string>
+    <string name="chat_private_message">Private message</string>
+    <string name="chat_reply_to">Replying to: %1$s</string>
+    <string name="chat_reply_cancel">Cancel reply</string>
+    <string name="chat_recording">Recording voice message…</string>
+    <string name="chat_send_voice">Send voice</string>
+    <string name="chat_composer_hint">Write a message…</string>
+    <string name="chat_voice">Voice message</string>
+    <string name="chat_playing">Playing</string>
+    <string name="chat_pin_forwarded">Forwarded pin</string>
+    <string name="chat_manage_message">Message options</string>
+    <string name="chat_reply">Reply to this message</string>
+    <string name="chat_delete">Delete message</string>
+    <string name="chat_close">Close</string>
+    <string name="chat_first_message">Send the first message and start the conversation</string>
+    <string name="chat_now">Now</string>
+    <string name="chat_read">Read</string>
+    <string name="chat_sent">Sent</string>
+    <string name="chat_forward_picker_subtitle">Choose a private conversation to send this pin.</string>
+    <string name="chat_forward_pin">Send to direct chat</string>
+    <string name="chat_forward_failed">The pin could not be sent. Check your connection and try again.</string>
+    <string name="chat_pin">Pin</string>
+    <string name="chat_more">More</string>
+    <string name="chat_voice_playback">Play voice message</string>
+    <string name="chat_record_permission">Microphone permission required</string>
+    <string name="chat_error_recording">Could not start voice recording</string>
+    <string name="chat_search_conversations">Chats</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_default_name">Conversation</string>
+    <string name="chat_start_conversation">Start a conversation</string>
+    <string name="chat_empty_preview">Start chatting</string>
+    <string name="chat_failed_title">Could not load messages</string>
+    <string name="chat_error">Something went wrong. Please try again.</string>
+
+    <string name="chat_search_messages">Search messages</string>
+    <string name="chat_mark_read">Mark as read</string>
+    <string name="chat_refresh">Refresh conversation</string>
+    <string name="chat_delete_confirm">Delete this message for everyone? This cannot be undone.</string>
+    <string name="chat_copy">Copy text</string>
+    <string name="chat_deleted_pin">This pin was removed by an administrator.</string>
+    <string name="chat_no_search_matches">No messages match this search.</string>
+    <string name="chat_edited">Edited</string>
+
+    <!-- Compact composer -->
+    <string name="chat_composer_span_hint">Message</string>
+    <string name="chat_emoji_open">Emoji</string>
+    <string name="chat_emoji_close">Close emoji</string>
+    <string name="chat_emoji_cat_smileys">Smileys</string>
+    <string name="chat_emoji_cat_gestures">Gestures</string>
+    <string name="chat_emoji_cat_hearts">Hearts</string>
+    <string name="chat_emoji_cat_objects">Objects</string>
+    <string name="chat_record_start">Hold to record</string>
+    <string name="chat_record_stop">Record now</string>
+    <string name="chat_recording_hold">Release to send</string>
+    <string name="chat_cancel_recording">Cancel recording</string>
+    <string name="chat_new_messages">New messages</string>
+    <string name="chat_search_people">People</string>
+    <string name="chat_search_failed">Search failed. Try again.</string>
+    <string name="chat_day_today">Today</string>
+    <string name="chat_copied">Copied</string>
+    <string name="chat_attach_pin">Send a pin</string>
+    <string name="chat_attach_pin_hint">Tap a pin to drop it into this conversation.</string>
+    <string name="chat_attach_pin_empty">No pins to send yet.</string>
+
+    <string name="chat_emoji_cat_activities">Activities</string>
+    <string name="chat_emoji_cat_animals">Animals</string>
+    <string name="chat_emoji_cat_flags">Flags</string>
+    <string name="chat_emoji_cat_food">Food</string>
+    <string name="chat_emoji_cat_recent">Recent</string>
+    <string name="chat_emoji_cat_symbols">Symbols</string>
+    <string name="chat_emoji_cat_travel">Travel</string>
+    <string name="chat_emoji_backspace">Delete</string>
+    <string name="chat_sending">Sending</string>
+    <string name="chat_retry">Not sent. Tap to retry</string>
+    <string name="chat_slide_cancel">Slide to cancel</string>
+
+    <!-- In-app image picker -->
+    <string name="picker_title">Choose a photo</string>
+    <string name="picker_all_photos">All photos</string>
+    <string name="picker_other_album">Other</string>
+    <string name="picker_close">Close</string>
+    <string name="picker_files">Browse files</string>
+    <string name="picker_partial_hint">You only allowed access to some photos.</string>
+    <string name="picker_manage">Manage</string>
+    <string name="picker_permission_title">Allow access to your photos</string>
+    <string name="picker_permission_body">PinBom needs permission to show your gallery here so you can pick a picture quickly. Photos stay on your phone until you choose one.</string>
+    <string name="picker_allow">Allow access</string>
+    <string name="picker_open_settings">Open settings</string>
+    <string name="picker_use_files">Choose from files instead</string>
+    <string name="picker_empty">No photos found on this device.</string>
+
+    <!-- Sign in / create account -->
+    <string name="auth_headline_login">Welcome back</string>
+    <string name="auth_headline_register">Create your account</string>
+    <string name="auth_subtitle_login">Sign in to see your pins and boards.</string>
+    <string name="auth_subtitle_register">It takes a few seconds. Start pinning what you love.</string>
+    <string name="auth_strength_weak">Weak</string>
+    <string name="auth_strength_ok">Fair</string>
+    <string name="auth_strength_strong">Strong</string>
+
+    <!-- Chat background and profile shortcut -->
+    <string name="chat_wallpaper_title">Chat background</string>
+    <string name="chat_wallpaper_choose">Choose from gallery</string>
+    <string name="chat_wallpaper_remove">Remove background</string>
+    <string name="chat_wallpaper_dim">Dimming</string>
+    <string name="chat_wallpaper_empty">No background set</string>
+    <string name="chat_wallpaper_saved">Background updated</string>
+    <string name="chat_wallpaper_failed">Couldn\'t use this photo</string>
+    <string name="chat_open_profile">View profile</string>
+</resources>

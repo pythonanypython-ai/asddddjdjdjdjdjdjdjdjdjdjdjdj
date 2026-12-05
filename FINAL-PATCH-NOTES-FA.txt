@@ -1,0 +1,5 @@
+PinBom Android Client - Final merged source
+
+این بسته از سورس کامل کلاینت پین‌بوم ساخته شده و پچ کش محلی و بازگشت سریع چت روی آن اعمال شده است.
+فایل‌های تغییرکرده: app/src/main/java/ir/pinbom/app/ui/screens/ChatScreens.kt, app/src/main/java/ir/pinbom/app/ui/ChatViewModels.kt, app/src/main/java/ir/pinbom/app/di/AppModule.kt, app/src/main/java/ir/pinbom/app/data/remote/ApiClient.kt, app/src/main/java/ir/pinbom/app/data/local/LocalDb.kt, app/src/main/java/ir/pinbom/app/data/chat/ChatRepository.kt
+قبل از انتشار، assembleDebug و تست دستی چت آنلاین/آفلاین، برگشت از پس‌زمینه، ارسال و دریافت پیام و ارتقای دیتابیس را اجرا کنید.
