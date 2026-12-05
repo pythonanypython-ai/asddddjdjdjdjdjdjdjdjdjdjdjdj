@@ -3,6 +3,7 @@ package ir.pinbom.app.ui
 import android.content.Context
 import android.net.Uri
 import android.util.Log
+import java.io.IOException
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.paging.Pager
@@ -67,18 +68,61 @@ class FeedSource(
     private val kind: String
 ) : PagingSource<String, Pin>() {
     override suspend fun load(params: LoadParams<String>): LoadResult<String, Pin> = try {
-        val page = repo.feed(kind, params.key.orEmpty())
-        if (kind == "home") repo.cache(page, replace = params.key.isNullOrBlank())
+        // A short bounded retry handles transient startup/network handshakes without
+        // making the user pull-to-refresh just because the first request raced connectivity.
+        val page = loadPageWithRetry(params.key.orEmpty())
+
+        // The API response is already usable. A local Room/cache failure must never
+        // turn a successful feed request into a fake "internet error" screen.
+        if (kind == "home") {
+            try {
+                repo.cache(page, replace = params.key.isNullOrBlank())
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (cacheError: Exception) {
+                Log.w("FeedSource", "Could not cache the loaded feed page", cacheError)
+            }
+        }
+
         LoadResult.Page(
             data = page.items,
             prevKey = null,
             nextKey = page.next_cursor.ifBlank { null }
         )
-    } catch (e: Exception) {
-        LoadResult.Error(e)
+    } catch (cancelled: CancellationException) {
+        // Paging cancels obsolete loads during refresh/navigation. Cancellation is
+        // control flow, not a network failure, and must reach Paging unchanged.
+        throw cancelled
+    } catch (error: Exception) {
+        LoadResult.Error(error)
+    }
+
+    private suspend fun loadPageWithRetry(cursor: String): ir.pinbom.app.data.remote.PinPage {
+        var attempt = 0
+        while (true) {
+            try {
+                return repo.feed(kind, cursor)
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (error: Exception) {
+                if (attempt >= 2 || !error.isTransientFeedFailure()) throw error
+                delay(350L * (1L shl attempt))
+                attempt++
+            }
+        }
     }
 
     override fun getRefreshKey(state: PagingState<String, Pin>): String? = null
+}
+
+private fun Throwable.isTransientFeedFailure(): Boolean {
+    var cause: Throwable? = this
+    while (cause != null) {
+        if (cause is IOException) return true
+        if (cause is HttpException && (cause.code() == 408 || cause.code() == 429 || cause.code() >= 500)) return true
+        cause = cause.cause
+    }
+    return false
 }
 
 @HiltViewModel
